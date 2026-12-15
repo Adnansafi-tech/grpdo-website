@@ -1,2 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.grpdo.org/</loc><lastmod>2026-12-15</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.grpdo.org/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.grpdo.org/assets/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.grpdo.org/assets/img/conference-hall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.grpdo.org/assets/img/women3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.grpdo.org/assets/img/edu-class1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.grpdo.org/assets/img/edu-class2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.grpdo.org/assets/img/peace5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.grpdo.org/assets/img/dialogue2.jpg</image:loc></image:image>
+  </url>
+</urlset>

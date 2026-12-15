@@ -129,7 +129,7 @@
   ];
   document.getElementById('projectGrid').innerHTML = projects.map(p => `
     <article class="pcard reveal is-in">
-      <div class="pcard__img"><img src="assets/img/${p.img}.jpg" alt="" loading="lazy"><span class="tag">${p.tag}</span></div>
+      <div class="pcard__img"><img src="assets/img/${p.img}.jpg" alt="${p.name}" loading="lazy"><span class="tag">${p.tag}</span></div>
       <div class="pcard__body">
         <h3>${p.name}</h3>
         <dl>
